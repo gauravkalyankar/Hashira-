@@ -129,7 +129,7 @@ public class test {
     }
     
     private static void processJsonFile(String filePath) throws Exception {
-        System.out.println("Processing: " + filePath);
+       // System.out.println("Processing: " + filePath);
         
         // Read and parse JSON file
         String jsonContent = new String(Files.readAllBytes(Paths.get(filePath)));
@@ -165,7 +165,7 @@ public class test {
         // Find constant term by evaluating polynomial at x=0
         BigInteger constantTerm = lagrangeInterpolation(selectedPoints, BigInteger.ZERO);
         
-        System.out.println("Constant term c: " + constantTerm);
+        System.out.println(" " + constantTerm);
     }
     
     public static void main(String[] args) throws Exception {
@@ -180,7 +180,7 @@ public class test {
             try {
                 processJsonFile(filePath);
             } catch (Exception e) {
-                System.err.println("Error processing " + filePath + ": " + e.getMessage());
+                //System.err.println("Error " + filePath + ": " + e.getMessage());
                 e.printStackTrace();
             }
         }
